@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>AFK Rewards</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ui-root">
+
+    <!-- AFK WIDGET -->
+    <div id="afkContainer" class="afk-container">
+      <div class="afk-card">
+
+        <div class="card-header">
+          <div class="header-left">
+            <div class="header-icon">
+              <img id="headerLogo" src="logo.png" alt="" />
+            </div>
+            <div class="header-text">
+              <h2 id="afkTitle">AFK Systeem</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="progress-section">
+            <div class="progress-meta">
+              <span class="progress-label" id="progressLabel">VOORTGANG NAAR BELONING</span>
+              <span class="progress-pct" id="progressText">0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="progressBar"></div>
+            </div>
+          </div>
+
+          <div class="timer-section">
+            <span class="timer-label" id="timerLabel">Volgende beloning over</span>
+            <div class="timer-badge">
+              <span class="timer-value" id="timerValue">--</span>
+            </div>
+          </div>
+
+          <div class="reward-preview" id="rewardPreview" style="display:none;">
+            <div class="reward-preview-info">
+              <span class="reward-preview-label" id="rewardPreviewLabel">--</span>
+              <span class="reward-preview-type" id="rewardPreviewType">--</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- NOTIFICATIES (raytrix_store style) -->
+    <div id="notification-container"></div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
