@@ -1,2 +1,1 @@
-# nouri_afk-rewards
-AFK Rewards.
+# AFK Rewards - Gemaakt door nouri27
